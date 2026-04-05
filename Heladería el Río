@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Heladería</title>
+</head>
+<body>
+  <h1>🍦 Mi Heladería</h1>
+
+  <h2>Sabores</h2>
+  <ul>
+    <li>Chocolate</li>
+    <li>Dulce de leche</li>
+    <li>Frutilla</li>
+  </ul>
+
+  <h2>Elegí tu tamaño</h2>
+  <button>1/4 kg</button>
+  <button>1/2 kg</button>
+  <button>1 kg</button>
+
+  <h2>Pedido</h2>
+  <input placeholder="Nombre"><br>
+  <input placeholder="Dirección"><br>
+  <button>Enviar por WhatsApp</button>
+</body>
+</html>
